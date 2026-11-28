@@ -92,6 +92,8 @@ This allows the Tru-Control iOS app to communicate with the system from anywhere
 
 Several free MQTT cloud services are sufficient for typical personal use and were successfully tested during development.
 
+https://github.com/mqtt/mqtt.org/wiki/public_brokers
+
 Once configured, the gateway runs as a background service and operates transparently.
 
 ---
