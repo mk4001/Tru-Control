@@ -1,5 +1,16 @@
 # Tru-Control 
 
+> [!WARNING]
+> ## Gateway 1.0 is phased out
+>
+> This repository describes **gateway 1.0**. It is **no longer supported**, will not receive updates and is being retired.
+>
+> ## 👉 [Gateway 2.0: illustrated setup guide](https://www.mf-lab.com/Tru-Control_Gateway-Setup.html)
+>
+> **Gateway 2.0** replaces it: it is set up from your iPhone, step by step, with a guide in English, Italian, French, German and Spanish. Its ready-to-use image will be available for download from that page soon.
+>
+> Still using gateway 1.0? **Tru-Control 2.2 is the last app version that supports it**: later versions will require gateway 2.0.
+
 <img width="150" alt="Tru-Control app icon" src="https://raw.githubusercontent.com/mk4001/Tru-Control/main/images/New-1024.png">
 
 *Download from App Store*
