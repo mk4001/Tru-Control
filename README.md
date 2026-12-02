@@ -9,7 +9,7 @@
 >
 > **Gateway 2.0** replaces it: it is set up from your iPhone, step by step, with a guide in English, Italian, French, German and Spanish. Its ready-to-use image (version 2.0.1) is available from that page and from the [gateway 2.0.1 release](https://github.com/mk4001/Tru-Control/releases/tag/v2.0.1), together with the software licences and sources.
 >
-> Still using gateway 1.0? **Tru-Control 2.2 is the last app version that supports it**: later versions will require gateway 2.0.
+> Still using gateway 1.0? **Tru-Control 2.3 is the last app version that supports it**: later versions will require gateway 2.0.
 
 <img width="150" alt="Tru-Control app icon" src="https://raw.githubusercontent.com/mk4001/Tru-Control/main/images/New-1024.png">
 
